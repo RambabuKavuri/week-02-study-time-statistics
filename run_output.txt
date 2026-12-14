@@ -1,0 +1,32 @@
+STUDY-TIME STATISTICS — ACTUAL RUN OUTPUT
+================================================
+study_hours = [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+quiz_marks  = [42.0, 48.0, 55.0, 62.0, 68.0, 74.0, 81.0, 88.0]
+
+Study-hour descriptive statistics:
+  mean: 2.8125
+  median: 2.7500
+  population_variance: 1.5586
+  sample_variance: 1.7812
+  population_std: 1.2484
+  sample_std: 1.3346
+
+Dot product [1, 2, 3] · [4, 5, 6] = 32.0000
+Paired covariance (population): 18.6406
+Paired covariance (sample):     21.3036
+Paired Pearson correlation:     0.9950
+
+Outlier test (replace 5.0 with 25.0 study hours):
+  mean: original=2.8125, with_outlier=5.3125
+  median: original=2.7500, with_outlier=2.7500
+  population_variance: original=1.5586, with_outlier=56.2461
+  sample_variance: original=1.7812, with_outlier=64.2812
+
+Constant-vector test [5, 5, 5, 5, 5, 5, 5, 5]:
+  standard_deviation: 0.0000
+  correlation with quiz_marks: undefined (NaN; zero standard deviation)
+
+Gradient descent (linear regression; standardized study_hours; MSE):
+  learning_rate=0.01: initial_loss=225.1875, final_loss=2.24870666
+  learning_rate=0.10: initial_loss=225.1875, final_loss=2.24749373
+  Note: both runs use the same standardized input, initialization, and 300 iterations.

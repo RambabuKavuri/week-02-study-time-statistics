@@ -1,0 +1,14 @@
+Project Title
+Mathematics & Statistics for Machine Learning — Study-time Statistics Mini-Lab
+
+Work Summary / Key Deliverables Completed
+Implemented an eight-observation study-hours and quiz-marks analysis in Python. Calculated mean, median, population and sample variance, standard deviations, dot product, covariance, and Pearson correlation. Added an outlier sensitivity test, a constant-vector zero-standard-deviation test, and gradient descent comparisons using learning rates 0.01 and 0.1. Generated a loss-versus-iteration plot, recorded actual program output, documented dependencies and synthetic-data provenance, and included a separate walkthrough reproduction folder.
+
+GitHub Repo / Commit URL
+[Paste your public GitHub repository URL here after uploading the project folder.]
+
+Demo / Screenshot Link (optional)
+[Optional: paste a link to outputs/loss_vs_iteration.png or a repository screenshot.]
+
+Submission note
+The Sheet 3 source was not attached; the walkthrough folder therefore reproduces the sample inputs supplied in the task prompt. Replace its inputs/code if your instructor expects exact Sheet 3 values.
